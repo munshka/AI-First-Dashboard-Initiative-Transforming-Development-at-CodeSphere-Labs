@@ -1,8 +1,8 @@
-**Coursera | Vibe Coding with GitHub Copilot | Assignment Submission
-**
+Coursera | Vibe Coding with GitHub Copilot | Assignment Submission
 
-**Scenario
-**
+
+Scenario
+
 You are working as an AI-Assisted Developer at CodeSphere Labs, a mid-sized product company building internal SaaS tools. The engineering team has recently adopted GitHub Copilot, but usage is inconsistent and unstructured. Some developers rely heavily on AI without clear prompts, leading to unpredictable outputs. Others avoid AI altogether due to concerns about quality, security, and maintainability.
 
 The company is preparing to build a new Customer Insights Dashboard within eight weeks. Leadership wants to determine whether a structured AI-assisted development workflow can improve speed and code quality without increasing technical debt.
@@ -30,8 +30,8 @@ Write a strategic implementation plan (600–700 words) describing how you would
 
 Note: Please upload the file in .txt format.
 
-**Guiding Points to Cover
-**
+Guiding Points to Cover
+
 1. Structured Prompt Engineering Framework
 Explain how you will standardize prompt design across the team. Describe how structured prompts (roles, constraints, formatting, intent clarity) improve reliability. Explain how a reusable prompt pattern library will be created and maintained.
 
